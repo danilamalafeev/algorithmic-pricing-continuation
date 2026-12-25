@@ -55,7 +55,7 @@ matching the constants in `main.tex`.
 
 ## Licensing
 
-- **Code** (environment, learners, scripts, tests): MIT — see `LICENSE`.
+- **Code** (environment, learners, scripts, tests): MITNC-1.1 (`LicenseRef-MITNC-1.1`) — see `LICENSE`.
 - **Paper** (`paper_preprint/main.tex`, figures): Creative Commons Attribution
   4.0 International (CC-BY-4.0).
 
